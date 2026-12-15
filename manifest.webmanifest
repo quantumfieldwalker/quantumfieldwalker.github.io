@@ -1,0 +1,9 @@
+{
+  "name": "Lantern App · Quantum Field Walker",
+  "short_name": "Lantern",
+  "start_url": "LanternApp.html",
+  "display": "standalone",
+  "background_color": "#050d0f",
+  "theme_color": "#050d0f",
+  "icons": [{"src": "lantern-icon.png", "sizes": "512x512", "type": "image/png"}]
+}
